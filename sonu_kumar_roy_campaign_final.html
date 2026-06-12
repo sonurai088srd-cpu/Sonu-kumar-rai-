@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#FF9933"> <!-- भाजपा का भगवा रंग -->
+    
+    <title>सोनु कुमार राय - जिला परिषद क्षेत्र संख्या 16</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding-bottom: 70px; 
+        }
+
+        :root {
+            --primary: #FF9933;   /* भगवा (Saffron) */
+            --secondary: #008000; /* हरा (Green) */
+            --dark-blue: #002244;
+            --whatsapp: #25D366;
+            --facebook: #1877F2;
+            --instagram: #E1306C;
+            --youtube: #FF0000;
+            --call: #007bff;
+            --white: #ffffff;
+        }
+
+        /* हेडर */
+        header {
+            background: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        header h2 { font-size: 22px; }
+        header p { font-size: 14px; font-weight: bold; }
+
+        /* हीरो सेक्शन */
+        .hero {
+            background: linear-gradient(rgba(0, 34, 68, 0.75), rgba(0, 34, 68, 0.75)), url('https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=800&q=80') center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 80px 20px 40px 20px;
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        /* प्रोफाइल फोटो स्टाइल */
+        .profile-pic {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid var(--white);
+            object-fit: cover;
+            position: absolute;
+            top: -70px;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            background-color: #eee;
+        }
+
+        .hero h1 { font-size: 28px; margin-bottom: 5px; color: #FFD700; }
+        .hero h3 { font-size: 16px; margin-bottom: 15px; font-weight: normal; }
+        
+        /* संकल्प स्लोगन */
+        .slogan-box {
+            background: rgba(255, 255, 255, 0.1);
+            border-left: 4px solid #FFD700;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+            text-align: left;
+            font-style: italic;
+            font-size: 15px;
+        }
+        .slogan-box strong { color: #FFD700; font-size: 18px; display: block; margin-bottom: 5px; }
+
+        .btn-donate {
+            background: var(--primary);
+            color: var(--white);
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            border: 2px solid var(--white);
+            font-size: 16px;
+        }
+
+        /* पद और परिचय सेक्शन */
+        .designations {
+            background: var(--white);
+            margin: -20px 20px 20px 20px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .designation-item {
+            color: var(--dark-blue);
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 8px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #ccc;
+        }
+        .designation-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .designation-item i {
+            color: var(--primary);
+            margin-right: 5px;
+        }
+
+        /* सोशल मीडिया लिंक्स */
+        .social-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            text-decoration: none;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .social-icon.fb { background: var(--facebook); }
+        .social-icon.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+        .social-icon.wa { background: var(--whatsapp); }
+        .social-icon.yt { background: var(--youtube); }
+
+        /* सेक्शंस */
+        .section-container {
+            background: var(--white);
+            margin: 20px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .section-title {
+            color: var(--dark-blue);
+            font-size: 20px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 5px;
+            font-weight: bold;
+        }
+
+        /* विजन और अपील सेक्शन */
+        .vision-text {
+            font-size: 15px;
+            color: #444;
+            text-align: justify;
+        }
+        .vision-text p {
+            margin-bottom: 12px;
+        }
+        .vision-text .highlight {
+            font-weight: bold;
+            color: var(--dark-blue);
+        }
+
+        /* डोनेशन सेक्शन - QR Code */
+        .qr-code-img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border: 2px solid #ddd;
+            padding: 5px;
+            background: white;
+        }
+
+        .upi-id {
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--dark-blue);
+            background: #e2e8f0;
+            padding: 8px 15px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        /* मोबाइल बॉटम नेविगेशन बार */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: var(--white);
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .nav-item {
+            text-align: center;
+            color: #555;
+            text-decoration: none;
+            font-size: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .nav-item i { font-size: 20px; }
+        .nav-item.wa { color: var(--whatsapp); }
+        .nav-item.call { color: var(--call); }
+        .nav-item.donate { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <!-- हेडर -->
+    <header>
+        <h2>सोनु कुमार राय</h2>
+        <p>जिला परिषद क्षेत्र संख्या 16</p>
+    </header>
+
+    <!-- हीरो सेक्शन -->
+    <div style="margin-top: 70px;"> 
+        <div class="hero">
+            <!-- उम्मीदवार की फोटो (1000742177.png) -->
+            <img src="1000742177.png" alt="सोनु कुमार राय" class="profile-pic" id="candidatePhoto">
+            
+            <h1>सोनु कुमार राय</h1>
+            <h3>भावी प्रत्याशी जिला परिषद क्षेत्र संख्या 16 के सदस्य हेतु</h3>
+            
+            <!-- संकल्प / स्लोगन -->
+            <div class="slogan-box">
+                <strong>सोनू कुमार राय का संकल्प:</strong>
+                "मैं बाहुबलियों के आगे नहीं झुकूंगा। मैं चुनाव लड़ने के लिए किसी पूंजीपति से हाथ नहीं मिलाऊंगा। मेरी जवाबदेही सिर्फ आपके प्रति होगी, इसीलिए मैं सीधे जनता के सहयोग से यह चुनाव लड़ रहा हूँ।"
+            </div>
+
+            <a href="#donate" class="btn-donate"><i class="fas fa-rupee-sign"></i> चुनाव फंड में सहयोग करें</a>
+        </div>
+    </div>
+
+    <!-- पद और परिचय -->
+    <div class="designations">
+        <div class="designation-item">
+            <i class="fas fa-star"></i> मण्डल अध्यक्ष भाजपा हथुआ (कुसौन्धी)
+        </div>
+        <div class="designation-item">
+            <i class="fas fa-award"></i> पूर्व जिला उपाध्यक्ष भाजयूमो गोपालगंज
+        </div>
+
+        <!-- सोशल मीडिया लिंक्स -->
+        <h4 style="margin-top:15px; color:#555; font-size: 14px;">मुझसे सोशल मीडिया पर जुड़ें:</h4>
+        <div class="social-container">
+            <a href="https://www.facebook.com/jay.rai.3939?mibextid=ZbWKwL" target="_blank" class="social-icon fb"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/sonu_rai_bjp?igsh=OGQ5ZDc2ODk2ZA==" target="_blank" class="social-icon ig"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@raisonu-1m" target="_blank" class="social-icon yt"><i class="fab fa-youtube"></i></a>
+            <a href="https://wa.me/message/IFLPX77FDID2N1" target="_blank" class="social-icon wa"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <!-- विजन और अपील -->
+    <div class="section-container">
+        <h3 class="section-title"><i class="fas fa-bullhorn"></i> मेरी अपील</h3>
+        <div class="vision-text">
+            <p><span class="highlight">जिला परिषद क्षेत्र संख्या 16 के सम्मानित बुजुर्गों, माताओं, बहनों और मेरे ऊर्जावान युवा साथियों...</span> आप सभी को सोनू कुमार राय का प्रणाम!</p>
+            
+            <p>साथियों, आज मैं यहाँ सिर्फ वोट मांगने नहीं आया हूँ। आज मैं आपके बीच एक कड़वा सच साझा करने आया हूँ। आज हमारा क्षेत्र संख्या 16 बुनियादी सुविधाओं के लिए तड़प रहा है। 'नल-जल' के नाम पर पाइप तो गाड़ दिए गए, लेकिन पानी गायब है। हमारे बच्चों के स्कूलों की हालत बदहाल है। गरीब का बच्चा पढ़ेगा नहीं, तो आगे कैसे बढ़ेगा? सरकारी दफ्तरों में चले जाइए, बिना घूस दिए एक छोटा सा कागज भी आगे नहीं सरकता। आज भी हमारे कई गांवों में पक्की सड़कें नहीं हैं। बीमार बुजुर्गों और गर्भवती माताओं को अस्पताल ले जाने में दम टूट जाता है।</p>
+            
+            <p>और सबसे दर्दनाक बात क्या है जानते हैं? हमारी आँखों के सामने, हमारी आज की युवा पीढ़ी को 'सूखे नशे' के दलदल में धकेला जा रहा है। युवाओं का भविष्य बर्बाद हो रहा है, और जब भी कोई गरीब या मजलूम इस अन्याय के खिलाफ आवाज उठाता है, तो इलाके के बाहुबली अपनी दबंगई से उसका गला घोंट रहे हैं।</p>
+            
+            <p>इन बाहुबलियों के पास काले धन की तिजोरियां हैं। ये चुनाव में करोड़ों रुपये पानी की तरह बहाएंगे। लेकिन मैंने तय किया है कि <span class="highlight">मैं किसी अमीर ठेकेदार या अपराधी से पैसा लेकर चुनाव नहीं लड़ूंगा।</span> क्योंकि अगर आज मैं उनसे पैसा लूंगा, तो कल मुझे उनकी गुलामी करनी पड़ेगी, आपकी सेवा नहीं!</p>
+            
+            <p>इसीलिए मैं आपके सामने झोली फैलाकर यह 'फंडरेजर' चला रहा हूँ। मुझे बाहुबलियों का काला धन नहीं, आपकी ईमानदारी का एक-एक रुपया चाहिए। आपका दिया हुआ एक रुपया सिर्फ एक सिक्का नहीं है, बल्कि इन बाहुबलियों के मुंह पर करारा तमाचा है! यह एक रुपया नल-जल का भ्रष्टाचार मिटाएगा, स्कूलों को सुधारेगा, सड़कों का जाल बिछाएगा और हमारे युवाओं को नशे से बचाकर रोजगार की ओर ले जाएगा।</p>
+            
+            <p>यह लड़ाई सोनू कुमार राय अकेले नहीं लड़ रहा है, यह लड़ाई क्षेत्र संख्या 16 का हर वो इंसान लड़ रहा है जो सम्मान से जीना चाहता है। आइए, इस बार धनबल को जनबल से हराएं!</p>
+            
+            <p style="text-align:center; font-weight:bold; font-size:16px; margin-top:20px; color:var(--primary);">जय हिंद! जय क्षेत्र संख्या 16 की जनता!</p>
+        </div>
+    </div>
+
+    <!-- डोनेशन सेक्शन (QR Code के साथ) -->
+    <div class="section-container" id="donate">
+        <h3 class="section-title"><i class="fas fa-hand-holding-usd"></i> जनबल फंड में सहयोग करें</h3>
+        <p style="font-size: 14px; margin-bottom: 15px; text-align:center;">धनबल को हराने के लिए आपके आर्थिक सहयोग की आवश्यकता है।</p>
+        
+        <div style="background:#f8f9fa; padding:20px 15px; border-radius:12px; text-align:center; border: 1px solid #ddd; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            
+            <p style="font-size:16px; font-weight:bold; color:#444;">नीचे दिए गए QR कोड को स्कैन करें</p>
+            
+            <!-- PhonePe QR Code (1000742138.png) -->
+            <img src="1000742138.png" alt="PhonePe QR Code" class="qr-code-img">
+            
+            <p style="margin: 10px 0; font-size:14px; color:#666;">या सीधे UPI ID पर भेजें:</p>
+            <div class="upi-id">7979747939@ybl</div> 
+            
+            <a href="upi://pay?pa=7979747939@ybl&pn=Sonu%20Kumar%20Rai&cu=INR" style="background:#25D366; color:white; padding:12px 20px; border-radius:8px; text-decoration:none; display:block; font-weight:bold; font-size:16px; margin-top:10px;">
+                <i class="fas fa-mobile-alt"></i> मोबाइल में Payment App खोलें
+            </a>
+            <p style="font-size: 11px; margin-top: 15px; color: #888;">*आप Google Pay, PhonePe, Paytm या किसी भी UPI ऐप का उपयोग कर सकते हैं।</p>
+        </div>
+    </div>
+
+    <!-- संपर्क जानकारी -->
+    <div class="section-container" style="text-align: center;">
+        <h3 class="section-title">संपर्क सूत्र</h3>
+        <p style="font-size: 18px; font-weight: bold; color: var(--dark-blue); margin-bottom: 10px;">
+            <i class="fas fa-phone-alt" style="color:var(--primary);"></i> 7979747939, 9801637086
+        </p>
+        <button onclick="shareWebsite()" style="background: var(--dark-blue); color: white; padding: 12px; border: none; border-radius: 8px; width: 100%; font-size: 16px; cursor: pointer;">
+            <i class="fas fa-share-alt"></i> इस वेबसाइट को अपने दोस्तों को भेजें
+        </button>
+    </div>
+
+    <!-- मोबाइल बॉटम नेविगेशन -->
+    <div class="bottom-nav">
+        <!-- कस्टम व्हाट्सएप लिंक -->
+        <a href="https://wa.me/message/IFLPX77FDID2N1" target="_blank" class="nav-item wa">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+        </a>
+        <a href="tel:+917979747939" class="nav-item call">
+            <i class="fas fa-phone-alt"></i>
+            <span>कॉल करें</span>
+        </a>
+        <a href="#donate" class="nav-item donate">
+            <i class="fas fa-rupee-sign"></i>
+            <span>सहयोग दें</span>
+        </a>
+    </div>
+
+    <script>
+        function shareWebsite() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'सोनु कुमार राय - चुनाव अभियान',
+                    text: 'कृपया मेरे चुनावी अभियान से जुड़ें, मेरे विचारों को पढ़ें और मेरा समर्थन करें:',
+                    url: window.location.href
+                }).catch((error) => console.log('शेयर करने में त्रुटि:', error));
+            } else {
+                let shareUrl = "https://wa.me/?text=" + encodeURIComponent("कृपया हमारे उम्मीदवार सोनु कुमार राय का समर्थन करें: " + window.location.href);
+                window.open(shareUrl, '_blank');
+            }
+        }
+    </script>
+</body>
+</html>
